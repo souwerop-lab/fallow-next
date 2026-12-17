@@ -1,0 +1,53 @@
+1:"$Sreact.fragment"
+2:"/fallow-next/_next/static/chunks/12zzghlqdi8c5.js"
+3:"/fallow-next/_next/static/chunks/0yu75_uwvdmv4.js"
+4:"/fallow-next/_next/static/chunks/2z5n8om9gsfb1.js"
+5:I[69054,["$2","$3","$4"],"CartHydrator"]
+6:I[70119,["$2","$3","$4"],"Header"]
+7:I[39756,["$2","$3","$4"],"default"]
+8:I[37457,["$2","$3","$4"],"default"]
+9:I[22016,["$2","$3","$4"],""]
+a:I[28587,["$2","$3","$4"],"CartDrawer"]
+b:I[28977,["$2","$3","$4"],"Analytics"]
+19:"ViewportBoundary"
+1a:I[97367,["$2","$3","$4"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2","$3","$4"],"$1b"]
+1d:"$Sreact.suspense"
+:HL["/fallow-next/_next/static/chunks/00vckll479zcu.css","style"]
+d:X
+10:X
+10:C
+13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"wrap pb-6","children":[["$","div",null,{"className":"pb-[clamp(24px,3vw,40px)] pt-[clamp(32px,5vw,72px)]","children":[["$","ol",null,{"className":"mb-5 flex flex-wrap gap-2 p-0","aria-label":"Checkout steps","children":[["$","li","1 Cart",{"className":"rounded-full px-3.5 py-1.5 text-sm bg-soft","children":"1 Cart"}],["$","li","2 Contact",{"className":"rounded-full px-3.5 py-1.5 text-sm bg-soft","children":"2 Contact"}],["$","li","3 Delivery",{"className":"rounded-full px-3.5 py-1.5 text-sm bg-soft","children":"3 Delivery"}],["$","li","4 Payment",{"className":"rounded-full px-3.5 py-1.5 text-sm bg-soft","children":"4 Payment"}],["$","li","5 Confirmation",{"aria-current":"step","className":"rounded-full px-3.5 py-1.5 text-sm bg-ink text-white","children":"5 Confirmation"}]]}],"$L14"]}],"$L15"]}],["$L16"],"$L17"]}],"p":"$@18","v":null,"s":"$d"}}]]
+11:[["children",{"s":"success","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@12","v":"$10","s":"$d"},"c":"$Q13"}]]
+e:[["children",{"s":"checkout","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@f","v":"$10","s":"$d"},"c":"$Q11"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/fallow-next/_next/static/chunks/00vckll479zcu.css","precedence":"next"}],["$","script","script-0",{"src":"/fallow-next/_next/static/chunks/12zzghlqdi8c5.js","async":true}],["$","script","script-1",{"src":"/fallow-next/_next/static/chunks/0yu75_uwvdmv4.js","async":true}],["$","script","script-2",{"src":"/fallow-next/_next/static/chunks/2z5n8om9gsfb1.js","async":true}]],["$","html",null,{"lang":"en","className":"oH4mvq_variable U0_ruG_variable","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"absolute -top-16 left-3 z-[100] rounded-xl bg-ink px-4 py-2.5 text-white focus:top-3","children":"Skip to content"}],["$","$L5",null,{}],["$","$L6",null,{}],["$","div",null,{"id":"main","tabIndex":-1,"className":"outline-none","children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[["$","main",null,{"className":"wrap py-24 text-center","children":[["$","h1",null,{"className":"h1","children":"Not found"}],["$","p",null,{"className":"lede mx-auto mt-4","children":"That page is not in the store."}],["$","$L9",null,{"href":"/shop","className":"btn mt-6","children":"Shop the range"}]]}],[]]}]}],["$","footer",null,{"className":"mt-24 bg-ink py-14 text-white","children":["$","div",null,{"className":"wrap","children":[["$","div",null,{"className":"grid grid-cols-2 gap-8 lg:grid-cols-[1.4fr_1fr_1fr]","children":[["$","div",null,{"className":"col-span-2 lg:col-span-1","children":[["$","$L9",null,{"href":"/","className":"logo text-5xl","children":"fallow"}],["$","p",null,{"className":"mt-3 max-w-[36ch] text-[#b4c3d8]","children":"Oat milk and cold tea, made at a small mill in Hood River, Oregon."}]]}],["$","div",null,{"children":[["$","h2",null,{"className":"mb-3 text-sm uppercase tracking-wider text-[#b4c3d8]","children":"Shop"}],["$","ul",null,{"children":[["$","li","/shop",{"children":["$","$L9",null,{"href":"/shop","className":"inline-flex min-h-11 min-w-11 items-center justify-center hover:underline","children":"All drinks"}]}],["$","li","/shop?type=oat",{"children":["$","$L9",null,{"href":"/shop?type=oat","className":"inline-flex min-h-11 min-w-11 items-center justify-center hover:underline","children":"Oat milk"}]}],["$","li","/shop?type=tea",{"children":["$","$L9",null,{"href":"/shop?type=tea","className":"inline-flex min-h-11 min-w-11 items-center justify-center hover:underline","children":"Iced tea"}]}]]}]]}],["$","div",null,{"children":[["$","h2",null,{"className":"mb-3 text-sm uppercase tracking-wider text-[#b4c3d8]","children":"Order"}],["$","ul",null,{"children":[["$","li","/cart",{"children":["$","$L9",null,{"href":"/cart","className":"inline-flex min-h-11 min-w-11 items-center justify-center hover:underline","children":"Cart"}]}],["$","li","/checkout",{"children":["$","$L9",null,{"href":"/checkout","className":"inline-flex min-h-11 min-w-11 items-center justify-center hover:underline","children":"Checkout"}]}]]}]]}]]}],["$","div",null,{"className":"mt-9 flex flex-wrap justify-between gap-x-6 gap-y-2 border-t border-[#36496a] pt-5 text-sm text-[#b4c3d8]","children":[["$","span",null,{"children":"Demo project, fictional company. Nothing here is sold, charged or shipped."}],["$","span",null,{"children":"© 2026 Fallow Oat Co. (fictional)"}]]}]]}]}],["$","$La",null,{}],["$","$Lb",null,{}]]}]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#16253B"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Order placed | Fallow"}],["$","meta","1",{"name":"description","content":"Demo project: a Next.js storefront for Fallow, a fictional oat milk and iced tea brand. Catalogue, product pages, cart, checkout."}],["$","meta","2",{"name":"robots","content":"noindex"}],["$","meta","3",{"property":"og:title","content":"Fallow: oat milk and cold tea"}],["$","meta","4",{"property":"og:description","content":"Demo project: a Next.js storefront for Fallow, a fictional oat milk and iced tea brand. Catalogue, product pages, cart, checkout."}],["$","meta","5",{"property":"og:site_name","content":"Fallow"}],["$","meta","6",{"property":"og:image","content":"http://localhost:3000/img/og.jpg"}],"$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}],null]}],"$L29"]}],"p":"$@2a","v":null,"s":"$d"}},"u":"$@2b","b":"Gkqqr1ILytUBk9_LRCkGL"}
+2c:"/fallow-next/_next/static/chunks/25jcklbrdp35j.js"
+2d:I[52077,["$2","$3","$4","$2c"],"SuccessView"]
+2e:I[97367,["$2","$3","$4"],"OutletBoundary"]
+30:I[27201,["$2","$3","$4"],"IconMark"]
+14:["$","h1",null,{"className":"h1","children":"Thank you"}]
+15:["$","$1d",null,{"fallback":["$","div",null,{"className":"skeleton h-64","aria-hidden":"true"}],"children":["$","$L2d",null,{}]}]
+16:["$","script","script-0",{"src":"/fallow-next/_next/static/chunks/25jcklbrdp35j.js","async":true}]
+17:["$","$L2e",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@2f"}]}]
+1e:["$","meta","7",{"property":"og:image:width","content":"1200"}]
+1f:["$","meta","8",{"property":"og:image:height","content":"630"}]
+20:["$","meta","9",{"property":"og:type","content":"website"}]
+21:["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","11",{"name":"twitter:title","content":"Fallow: oat milk and cold tea"}]
+23:["$","meta","12",{"name":"twitter:description","content":"Demo project: a Next.js storefront for Fallow, a fictional oat milk and iced tea brand. Catalogue, product pages, cart, checkout."}]
+24:["$","meta","13",{"name":"twitter:image","content":"http://localhost:3000/img/og.jpg"}]
+25:["$","meta","14",{"name":"twitter:image:width","content":"1200"}]
+26:["$","meta","15",{"name":"twitter:image:height","content":"630"}]
+27:["$","link","16",{"rel":"icon","href":"/fallow-next/icon.svg?icon.27tmti36pssvy.svg","sizes":"any","type":"image/svg+xml"}]
+28:["$","$L30","17",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+2f:null
+2b:true
+d:C
+12:"$undefined"
+f:"$undefined"
+c:"$undefined"
+2a:"$undefined"
+18:"$undefined"
